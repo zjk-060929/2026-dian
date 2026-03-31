@@ -1,0 +1,96 @@
+{
+  "device": "cpu",
+  "notes": "If CUDA is unavailable, peak_vram_mb is null and the script reports CPU inference latency only.",
+  "benchmarks": [
+    {
+      "patch_size": 14,
+      "sequence_length": 4,
+      "gdn": {
+        "params": 24046,
+        "latency_ms_mean": 1.5892999993714814,
+        "latency_ms_std": 0.1518928342744073,
+        "peak_vram_mb": null
+      },
+      "vit": {
+        "hidden_dim": 32,
+        "num_blocks": 2,
+        "params": 23914,
+        "latency_ms_mean": 0.6887333292979747,
+        "latency_ms_std": 0.06517979294152049,
+        "peak_vram_mb": null
+      }
+    },
+    {
+      "patch_size": 7,
+      "sequence_length": 16,
+      "gdn": {
+        "params": 19726,
+        "latency_ms_mean": 4.087583331662851,
+        "latency_ms_std": 0.16703878809611916,
+        "peak_vram_mb": null
+      },
+      "vit": {
+        "hidden_dim": 32,
+        "num_blocks": 2,
+        "params": 19594,
+        "latency_ms_mean": 1.0366999922553077,
+        "latency_ms_std": 0.05235927042278627,
+        "peak_vram_mb": null
+      }
+    },
+    {
+      "patch_size": 4,
+      "sequence_length": 49,
+      "gdn": {
+        "params": 19726,
+        "latency_ms_mean": 11.233866670712208,
+        "latency_ms_std": 0.38610412463120797,
+        "peak_vram_mb": null
+      },
+      "vit": {
+        "hidden_dim": 32,
+        "num_blocks": 2,
+        "params": 19594,
+        "latency_ms_mean": 1.188850001199171,
+        "latency_ms_std": 0.02330026797732723,
+        "peak_vram_mb": null
+      }
+    },
+    {
+      "patch_size": 2,
+      "sequence_length": 196,
+      "gdn": {
+        "params": 24046,
+        "latency_ms_mean": 35.99219999159686,
+        "latency_ms_std": 0.5231227871886983,
+        "peak_vram_mb": null
+      },
+      "vit": {
+        "hidden_dim": 32,
+        "num_blocks": 2,
+        "params": 23914,
+        "latency_ms_mean": 0.7324666657950729,
+        "latency_ms_std": 0.15232861899372424,
+        "peak_vram_mb": null
+      }
+    },
+    {
+      "patch_size": 1,
+      "sequence_length": 784,
+      "gdn": {
+        "params": 42766,
+        "latency_ms_mean": 139.62876666725302,
+        "latency_ms_std": 3.254982492697878,
+        "peak_vram_mb": null
+      },
+      "vit": {
+        "hidden_dim": 32,
+        "num_blocks": 2,
+        "params": 42634,
+        "latency_ms_mean": 1.7696666861108195,
+        "latency_ms_std": 0.3151428981017548,
+        "peak_vram_mb": null
+      }
+    }
+  ]
+}

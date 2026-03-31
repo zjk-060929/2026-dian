@@ -1,0 +1,14 @@
+{
+  "input_shape": [
+    2,
+    6,
+    16
+  ],
+  "output_shape": [
+    2,
+    6,
+    16
+  ],
+  "max_output_diff": 0.0,
+  "max_state_diff": 0.0
+}

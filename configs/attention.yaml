@@ -1,0 +1,9 @@
+seed: 42
+batch_size: 2
+seq_len: 8
+hidden_dim: 32
+num_heads: 4
+num_kv_heads: 2
+initial_seq_len: 10
+decode_steps: 5
+artifact_dir: artifacts/attention

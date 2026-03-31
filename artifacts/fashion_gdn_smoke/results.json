@@ -1,0 +1,66 @@
+{
+  "config": {
+    "seed": 42,
+    "data_root": "data",
+    "batch_size": 32,
+    "num_workers": 0,
+    "epochs": 5,
+    "learning_rate": 0.001,
+    "weight_decay": 0.0001,
+    "image_size": 28,
+    "patch_size": 7,
+    "hidden_dim": 32,
+    "num_blocks": 2,
+    "mlp_ratio": 2.0,
+    "dropout": 0.1,
+    "num_classes": 10,
+    "val_ratio": 0.1,
+    "use_positional_embedding": true,
+    "download": true,
+    "fallback_to_fake_data": true,
+    "artifact_dir": "artifacts/fashion_gdn_smoke",
+    "device": "auto",
+    "train_subset": 256,
+    "val_subset": 128,
+    "test_subset": 128,
+    "max_train_batches": 2,
+    "max_val_batches": 1,
+    "max_test_batches": 1
+  },
+  "history": {
+    "train_loss": [
+      2.3065086603164673,
+      2.2646855115890503,
+      2.2556493282318115,
+      2.231684684753418,
+      2.19085955619812
+    ],
+    "train_acc": [
+      0.109375,
+      0.15625,
+      0.1875,
+      0.1875,
+      0.140625
+    ],
+    "val_loss": [
+      2.2852330207824707,
+      2.273540496826172,
+      2.2689828872680664,
+      2.2499208450317383,
+      2.226883888244629
+    ],
+    "val_acc": [
+      0.0625,
+      0.09375,
+      0.125,
+      0.1875,
+      0.21875
+    ]
+  },
+  "metrics": {
+    "best_val_acc": 0.21875,
+    "test_loss": 2.3278861045837402,
+    "test_acc": 0.125,
+    "device": "cpu"
+  }
+}

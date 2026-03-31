@@ -1,0 +1,203 @@
+{
+  "standard_mha": {
+    "input_shape": [
+      2,
+      8,
+      32
+    ],
+    "output_shape": [
+      2,
+      8,
+      32
+    ]
+  },
+  "kv_cache_demo": [
+    {
+      "step": 1,
+      "query_shape": [
+        2,
+        1,
+        32
+      ],
+      "output_shape": [
+        2,
+        1,
+        32
+      ],
+      "key_cache_shape": [
+        2,
+        4,
+        11,
+        8
+      ],
+      "value_cache_shape": [
+        2,
+        4,
+        11,
+        8
+      ]
+    },
+    {
+      "step": 2,
+      "query_shape": [
+        2,
+        1,
+        32
+      ],
+      "output_shape": [
+        2,
+        1,
+        32
+      ],
+      "key_cache_shape": [
+        2,
+        4,
+        12,
+        8
+      ],
+      "value_cache_shape": [
+        2,
+        4,
+        12,
+        8
+      ]
+    },
+    {
+      "step": 3,
+      "query_shape": [
+        2,
+        1,
+        32
+      ],
+      "output_shape": [
+        2,
+        1,
+        32
+      ],
+      "key_cache_shape": [
+        2,
+        4,
+        13,
+        8
+      ],
+      "value_cache_shape": [
+        2,
+        4,
+        13,
+        8
+      ]
+    },
+    {
+      "step": 4,
+      "query_shape": [
+        2,
+        1,
+        32
+      ],
+      "output_shape": [
+        2,
+        1,
+        32
+      ],
+      "key_cache_shape": [
+        2,
+        4,
+        14,
+        8
+      ],
+      "value_cache_shape": [
+        2,
+        4,
+        14,
+        8
+      ]
+    },
+    {
+      "step": 5,
+      "query_shape": [
+        2,
+        1,
+        32
+      ],
+      "output_shape": [
+        2,
+        1,
+        32
+      ],
+      "key_cache_shape": [
+        2,
+        4,
+        15,
+        8
+      ],
+      "value_cache_shape": [
+        2,
+        4,
+        15,
+        8
+      ]
+    }
+  ],
+  "variants": {
+    "MHA": {
+      "num_kv_heads": 4,
+      "output_shape": [
+        2,
+        8,
+        32
+      ],
+      "key_cache_shape": [
+        2,
+        4,
+        8,
+        8
+      ],
+      "value_cache_shape": [
+        2,
+        4,
+        8,
+        8
+      ]
+    },
+    "GQA": {
+      "num_kv_heads": 2,
+      "output_shape": [
+        2,
+        8,
+        32
+      ],
+      "key_cache_shape": [
+        2,
+        2,
+        8,
+        8
+      ],
+      "value_cache_shape": [
+        2,
+        2,
+        8,
+        8
+      ]
+    },
+    "MQA": {
+      "num_kv_heads": 1,
+      "output_shape": [
+        2,
+        8,
+        32
+      ],
+      "key_cache_shape": [
+        2,
+        1,
+        8,
+        8
+      ],
+      "value_cache_shape": [
+        2,
+        1,
+        8,
+        8
+      ]
+    }
+  }
+}
